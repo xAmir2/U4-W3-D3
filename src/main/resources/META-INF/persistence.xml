@@ -5,7 +5,10 @@
 
 
     <persistence-unit name="u4w3d3pu">
-
+        <class>amirka.entities.Attendance</class>
+        <class>amirka.entities.Event</class>
+        <class>amirka.entities.Person</class>
+        <class>amirka.entities.Location</class>
         <properties>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/u4w3d3"/>
             <property name="jakarta.persistence.jdbc.user" value="postgres"/>

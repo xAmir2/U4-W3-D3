@@ -12,7 +12,7 @@ public class Event {
     //Creating the various column of the table
     @Id
     @GeneratedValue
-    @Column(name = "user_id")
+    @Column(name = "event_id")
     private UUID id;
     @Column(name = "event_title", nullable = false, length = 40)
     private String title;
